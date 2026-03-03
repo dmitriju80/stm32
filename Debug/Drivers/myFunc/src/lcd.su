@@ -1,0 +1,12 @@
+../Drivers/myFunc/src/lcd.c:8:6:sendData	16	static
+../Drivers/myFunc/src/lcd.c:21:6:initLCD	24	static
+../Drivers/myFunc/src/lcd.c:69:6:writeLCD	24	static
+../Drivers/myFunc/src/lcd.c:79:6:writeStringLCD	32	static
+../Drivers/myFunc/src/lcd.c:90:6:moveXY	24	static
+../Drivers/myFunc/src/lcd.c:161:6:moveDisplayRight	24	static
+../Drivers/myFunc/src/lcd.c:171:6:moveDisplayLeft	24	static
+../Drivers/myFunc/src/lcd.c:181:6:CursorBlink	24	static
+../Drivers/myFunc/src/lcd.c:192:6:Underline	24	static
+../Drivers/myFunc/src/lcd.c:206:6:clr	16	static
+../Drivers/myFunc/src/lcd.c:220:6:Clear	24	static
+../Drivers/myFunc/src/lcd.c:239:6:Centr	32	static

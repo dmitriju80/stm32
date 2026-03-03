@@ -1,0 +1,12 @@
+../Drivers/myFunc/src/lcd.c:8:6:sendData	1
+../Drivers/myFunc/src/lcd.c:21:6:initLCD	1
+../Drivers/myFunc/src/lcd.c:69:6:writeLCD	1
+../Drivers/myFunc/src/lcd.c:79:6:writeStringLCD	2
+../Drivers/myFunc/src/lcd.c:90:6:moveXY	22
+../Drivers/myFunc/src/lcd.c:161:6:moveDisplayRight	1
+../Drivers/myFunc/src/lcd.c:171:6:moveDisplayLeft	1
+../Drivers/myFunc/src/lcd.c:181:6:CursorBlink	1
+../Drivers/myFunc/src/lcd.c:192:6:Underline	1
+../Drivers/myFunc/src/lcd.c:206:6:clr	2
+../Drivers/myFunc/src/lcd.c:220:6:Clear	1
+../Drivers/myFunc/src/lcd.c:239:6:Centr	4

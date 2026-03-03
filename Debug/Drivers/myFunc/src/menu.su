@@ -1,0 +1,8 @@
+../Drivers/myFunc/src/menu.c:113:8:nextMenu	0	static
+../Drivers/myFunc/src/menu.c:116:6:Rus_Menu	3216	static
+../Drivers/myFunc/src/menu.c:130:6:button	0	static
+../Drivers/myFunc/src/menu.c:161:6:cursor	24	static
+../Drivers/myFunc/src/menu.c:179:6:bbb	8	static
+../Drivers/myFunc/src/menu.c:192:6:menu	56	static
+../Drivers/myFunc/src/menu.c:739:6:cleareMenuCheckHundler	0	static
+../Drivers/myFunc/src/menu.c:746:6:settingInFuncMenu	0	static

@@ -1,0 +1,8 @@
+../Drivers/myFunc/src/menu.c:113:8:nextMenu	1
+../Drivers/myFunc/src/menu.c:116:6:Rus_Menu	2
+../Drivers/myFunc/src/menu.c:130:6:button	6
+../Drivers/myFunc/src/menu.c:161:6:cursor	3
+../Drivers/myFunc/src/menu.c:179:6:bbb	2
+../Drivers/myFunc/src/menu.c:192:6:menu	120
+../Drivers/myFunc/src/menu.c:739:6:cleareMenuCheckHundler	2
+../Drivers/myFunc/src/menu.c:746:6:settingInFuncMenu	1

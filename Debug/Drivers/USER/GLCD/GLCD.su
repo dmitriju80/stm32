@@ -1,0 +1,13 @@
+../Drivers/USER/GLCD/GLCD.c:61:13:LCD_CtrlLinesConfig	4	static
+../Drivers/USER/GLCD/GLCD.c:99:13:LCD_FSMCConfig	4	static
+../Drivers/USER/GLCD/GLCD.c:153:13:LCD_Configuration	8	static
+../Drivers/USER/GLCD/GLCD.c:300:13:delay_ms	24	static
+../Drivers/USER/GLCD/GLCD.c:317:6:LCD_Initializtion	2536	static
+../Drivers/USER/GLCD/GLCD.c:1153:6:LCD_Clear	96	static
+../Drivers/USER/GLCD/GLCD.c:1214:10:LCD_GetPoint	80	static
+../Drivers/USER/GLCD/GLCD.c:1259:6:LCD_SetPoint	56	static
+../Drivers/USER/GLCD/GLCD.c:1282:6:LCD_DrawLine	32	static
+../Drivers/USER/GLCD/GLCD.c:1376:6:PutChar	48	static
+../Drivers/USER/GLCD/GLCD.c:1410:6:GUI_Text	48	static
+../Drivers/USER/GLCD/GLCD.c:1447:6:PutChinese	64	static
+../Drivers/USER/GLCD/GLCD.c:1486:6:GUI_Chinese	40	static

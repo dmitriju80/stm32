@@ -1,0 +1,93 @@
+#ifndef NAMEROOMS_H
+#define NAMEROOMS_H
+
+
+#define QUANTITY_ADDRESS 64 // количество адресов
+
+
+// наименование помещений по адресам//
+#define ADDRESS_0 	"ADDRESS_0 "
+#define ADDRESS_1 	"ADDRESS_1 "
+#define ADDRESS_2 	"ADDRESS_2 "
+#define ADDRESS_3	"ADDRESS_3 "
+
+#define ADDRESS_4 	"ADDRESS_4 "
+#define ADDRESS_5 	"ADDRESS_5 "
+#define ADDRESS_6 	"ADDRESS_6 "
+#define ADDRESS_7 	"ADDRESS_7 "
+
+#define ADDRESS_8 	"ADDRESS_8 "
+#define ADDRESS_9 	"ADDRESS_9 "
+#define ADDRESS_10 	"ADDRESS_10"
+#define ADDRESS_11	"ADDRESS_11" 
+
+#define ADDRESS_12 	"ADDRESS_12" 
+#define ADDRESS_13 	"ADDRESS_13" 
+#define ADDRESS_14 	"ADDRESS_14" 
+#define ADDRESS_15 	"ADDRESS_15"
+
+#define ADDRESS_16 	"ADDRESS_16" 
+#define ADDRESS_17 	"ADDRESS_17" 
+#define ADDRESS_18 	"ADDRESS_18" 
+#define ADDRESS_19	"ADDRESS_19" 
+
+#define ADDRESS_20 	"ADDRESS_20" 
+#define ADDRESS_21 	"ADDRESS_21" 
+#define ADDRESS_22 	"ADDRESS_22" 
+#define ADDRESS_23 	"ADDRESS_23"
+
+#define ADDRESS_24 	"ADDRESS_24" 
+#define ADDRESS_25 	"ADDRESS_25" 
+#define ADDRESS_26 	"ADDRESS_26" 
+#define ADDRESS_27	"ADDRESS_27" 
+
+#define ADDRESS_28 	"ADDRESS_28" 
+#define ADDRESS_29 	"ADDRESS_29" 
+#define ADDRESS_30 	"ADDRESS_30" 
+#define ADDRESS_31 	"ADDRESS_31"
+
+#define ADDRESS_32 	"ADDRESS_32" 
+#define ADDRESS_33 	"ADDRESS_33" 
+#define ADDRESS_34 	"ADDRESS_34" 
+#define ADDRESS_35	"ADDRESS_35" 
+
+#define ADDRESS_36	"ADDRESS_36" 
+#define ADDRESS_37 	"ADDRESS_37" 
+#define ADDRESS_38 	"ADDRESS_38" 
+#define ADDRESS_39 	"ADDRESS_39"
+
+#define ADDRESS_40 	"ADDRESS_40" 
+#define ADDRESS_41 	"ADDRESS_41"
+#define ADDRESS_42 	"ADDRESS_42" 
+#define ADDRESS_43 	"ADDRESS_43" 
+
+#define ADDRESS_44 	"ADDRESS_44" 
+#define ADDRESS_45 	"ADDRESS_45"
+#define ADDRESS_46 	"ADDRESS_46" 
+#define ADDRESS_47 	"ADDRESS_47"
+
+#define ADDRESS_48 	"ADDRESS_48" 
+#define ADDRESS_49 	"ADDRESS_49"
+#define ADDRESS_50 	"ADDRESS_50"
+#define ADDRESS_51 	"ADDRESS_51"
+
+#define ADDRESS_52 	"ADDRESS_52" 
+#define ADDRESS_53 	"ADDRESS_53"
+#define ADDRESS_54 	"ADDRESS_54"
+#define ADDRESS_55 	"ADDRESS_55"
+
+#define ADDRESS_56 	"ADDRESS_56" 
+#define ADDRESS_57 	"ADDRESS_57" 
+#define ADDRESS_58 	"ADDRESS_58" 
+#define ADDRESS_59 	"ADDRESS_59" 
+
+#define ADDRESS_60 	"ADDRESS_60" 
+#define ADDRESS_61 	"ADDRESS_61" 
+#define ADDRESS_62 	"ADDRESS_62" 
+#define ADDRESS_63 	"ADDRESS_63"
+// наименование помещений по адресам//
+
+
+
+
+#endif /* NAMEROOMS_H */
